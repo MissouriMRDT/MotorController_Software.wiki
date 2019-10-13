@@ -9,11 +9,9 @@ To flash the object file Lab05b.out onto the [LaunchXL-F28027f](https://www.digi
 
 1. Download an Install [Ti GUIComposer v2](http://dev.ti.com/gc)
 2. Set the LaunchXL switches to the flash configuration:
-     a. Serial Switch Off
-     b. Boot Switch: 1-On; 2-On; 3-On
+![Flash Mode](https://user-images.githubusercontent.com/31864022/66720057-56a88f80-edbd-11e9-8cc2-a260bd5ee65a.png)
 
 3. Move [proj_lab05b.out](https://github.com/MissouriMRDT/MotorController_Software/releases/download/2018/proj_lab05b.out) to "C:\ti\guicomposer\webapps\InstaSPIN_F2802xF_UNIVERSAL" and rename the file to "appProgram.out"
 4. Run "C:\ti\guicomposer\webapps\InstaSPIN_F2802xF_UNIVERSAL\InstaSPIN_UNIVERSAL.exe". 
 5. Re-set the switches back to the run configuration:
-     a. Serial Switch Off
-     b. Boot Switch: 1-On; 2-On; 3-Off
+![Run Mode](https://user-images.githubusercontent.com/31864022/66720055-40023880-edbd-11e9-84e0-d572bf5df954.png)
