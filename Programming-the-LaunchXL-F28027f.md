@@ -13,6 +13,8 @@ To flash the object file Lab05b.out onto the [LaunchXL-F28027f](https://www.digi
 
 3. Add jumpers to Pins JP1, JP2, and JP3 to power the Piccolo.
 4. Move [proj_lab05b.out](https://github.com/MissouriMRDT/MotorController_Software/releases/download/2018/proj_lab05b.out) to "C:\ti\guicomposer\webapps\InstaSPIN_F2802xF_UNIVERSAL" and rename the file to "appProgram.out"
-5. Run "C:\ti\guicomposer\webapps\InstaSPIN_F2802xF_UNIVERSAL\InstaSPIN_UNIVERSAL.exe". 
-6. Re-set the switches back to the run configuration:
+5. Plug the LaunchXL into your computer via USB
+6. Check Device Manager to ensure LaunchXL is connected and identified [Add Image]
+7. Run "C:\ti\guicomposer\webapps\InstaSPIN_F2802xF_UNIVERSAL\InstaSPIN_UNIVERSAL.exe". 
+8. Re-set the switches back to the run configuration:
 ![Run Mode](https://user-images.githubusercontent.com/31864022/66720055-40023880-edbd-11e9-84e0-d572bf5df954.png)
